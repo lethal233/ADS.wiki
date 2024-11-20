@@ -91,7 +91,7 @@ protected:
     const auto share_dir = ament_index_cpp::get_package_share_directory("autonomous_emergency_braking");
     // std::cout << "share_dir: " << share_dir << std::endl;
     options.arguments(
-    {"--ros-args", "--params-file", "/home/sora/Desktop/shilonl/autoware/src/launcher/autoware_launch/autoware_launch/config/control/autonomous_emergency_braking/autonomous_emergency_braking.param.yaml"});
+    {"--ros-args", "--params-file", "/home/sora/Desktop/xxx/autoware/src/launcher/autoware_launch/autoware_launch/config/control/autonomous_emergency_braking/autonomous_emergency_braking.param.yaml"});
   }
 
 TrajectoryPoint makePoint(const double x, const double y, const float vx)
@@ -136,6 +136,24 @@ TEST_F(AEBTest, GenerateEgoPath_Valid_Input)
 ```
 
 ## Notes
+
+### Add license declaration (or you will fail some tests)
+
+```cpp
+// Copyright 2021 The Autoware Foundation
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+```
 
 ### Load hard-coded params
 ```cpp
