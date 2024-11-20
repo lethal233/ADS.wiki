@@ -2,7 +2,7 @@
 
 ## Write test cases
 
-- [x] Can write test cases (although it can be challenging to write test cases for certain PRs).
+- [x] Can write test cases (it can be challenging and time-consuming to write test cases for certain PRs).
 - [x] Can run test cases.
 - [ ] Make test cases fail (including mocking data).
 - [ ] How can we effectively evaluate the tests we write?
