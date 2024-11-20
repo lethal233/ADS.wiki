@@ -4,7 +4,7 @@
 
 - [x] Can write test cases (it can be challenging and time-consuming to write test cases for certain PRs).
 - [x] Can run test cases.
-- [ ] Make test cases fail (including mocking data).
+- [ ] Make test cases fail (including mocking the input).
 - [ ] How can we effectively evaluate the tests we write?
 
 ## Version Control
