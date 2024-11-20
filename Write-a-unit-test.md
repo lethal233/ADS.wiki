@@ -155,7 +155,7 @@ TEST_F(AEBTest, GenerateEgoPath_Valid_Input)
 // limitations under the License.
 ```
 
-### Load hard-coded params
+### Load hard-coded params (if necessary)
 ```cpp
     parameters.emplace_back(rclcpp::Parameter("wheel_radius", 0.39));
     parameters.emplace_back(rclcpp::Parameter("wheel_width", 0.42));
@@ -169,11 +169,11 @@ TEST_F(AEBTest, GenerateEgoPath_Valid_Input)
     parameters.emplace_back(rclcpp::Parameter("max_steer_angle", 0.7));
     options.parameter_overrides(parameters);
 ```
-### Load params
+### Load params (if necessary)
 ```cpp
 const auto share_dir = ament_index_cpp::get_package_share_directory("autonomous_emergency_braking");
     // std::cout << "share_dir: " << share_dir << std::endl;
     options.arguments(
-    {"--ros-args", "--params-file", "/home/sora/Desktop/shilonl/autoware/src/launcher/autoware_launch/autoware_launch/config/control/autonomous_emergency_braking/autonomous_emergency_braking.param.yaml"});
+    {"--ros-args", "--params-file", "/home/sora/Desktop/xxxx/autoware/src/launcher/autoware_launch/autoware_launch/config/control/autonomous_emergency_braking/autonomous_emergency_braking.param.yaml"});
   }
 ```
