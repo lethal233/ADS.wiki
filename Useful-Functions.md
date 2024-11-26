@@ -16,7 +16,7 @@ TrajectoryPoint generateTestTrajectoryPoint(
   p.acceleration_mps2 = acc;
   return p;
 }
-
+```
 ## Generate PathWithLaneId
 
 `autoware/src/universe/autoware.universe/common/motion_utils/test/src/resample/test_resample.cpp`
@@ -46,4 +46,4 @@ PathWithLaneId generateTestPathWithLaneId(
   return path;
 }
 ```
-```
+
