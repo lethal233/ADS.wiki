@@ -1,4 +1,4 @@
-# Generate Test Trajectory Points
+## Generate Test Trajectory Points
 
 `autoware/src/universe/autoware.universe/common/motion_utils/test/src/resample/test_resample.cpp`
 
