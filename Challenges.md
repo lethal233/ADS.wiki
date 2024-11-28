@@ -11,5 +11,5 @@
 
 Autoware comprises various components that are integrated to function as a whole. We must ensure that all other components have the corresponding version when checking out a component (for instance, Autoware.universe) to a specific commit version.
 
-- [ ] Code refactoring: previous classes were replaced with (a) new class(es)
+- [ ] Code refactoring: classes were replaced with new class(es)
 - [ ] Build time concern: it takes at least 20 minutes to build Autoware on a specific version (on Yuqi's workstation)
