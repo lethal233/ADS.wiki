@@ -30,3 +30,8 @@ e.g., ROS node publisher/subscriber: most ROS nodes will need to be tested at al
 For regression tests, it is always best to write them at the lowest possible level, where the problem is exhibited.
 
 
+### For our research
+
+The difficult part is to write Level 2 tests.
+
+
